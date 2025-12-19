@@ -6,7 +6,7 @@ const projects = [
     title: "Streamline News Platform",
     description:
       "Full-stack news platform with secure role-based publishing, JWT authentication, image uploads, and category-based content filtering.",
-    image: "/projects/streamline-news.png",
+    image: "/projects/image.png",
     tags: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
     demoUrl: "#",
     githubUrl: "#",
@@ -16,7 +16,7 @@ const projects = [
     title: "Live Collaboration Platform",
     description:
       "Real-time collaborative editor enabling multiple users to edit, chat, and save documents with live synchronization.",
-    image: "/projects/live-collaboration.png",
+    image: "/projects/2.png",
     tags: ["React", "Quill.js", "Socket.IO", "Firebase Auth", "MongoDB"],
     demoUrl: "#",
     githubUrl: "#",
@@ -26,8 +26,8 @@ const projects = [
     title: "DeepFake Detection System",
     description:
       "AI-powered system detecting fake audio and video using machine learning, deep learning models, and Flask-based web application.",
-      
-    image: "/projects/fake-media-detection.png",
+
+    image: "/projects/3.png",
     tags: ["Python", "TensorFlow", "Librosa", "Random Forest", "Flask"],
     demoUrl: "#",
     githubUrl: "#",
